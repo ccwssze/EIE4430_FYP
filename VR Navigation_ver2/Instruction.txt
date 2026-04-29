@@ -1,0 +1,13 @@
+Steps:
+
+1. Connect your VR device to PC. (HTC Vive controllers are not supported)
+
+2. Open SteamVR in Steam.
+
+3. Open VR Navigation Lab.exe in the "VR Navigation Lab" folder and follow the instructions inside. (~ 15 minutes)
+
+4. After completing the VR Navigation Lab, go to the link below to fill in the survey. (~ 5 minutes)
+https://docs.google.com/forms/d/e/1FAIpQLSf7LIjqFWQmqeN3UfmdXDPDM35tXE8lAqp25GMbuOSXSk6jyg/viewform?usp=dialog
+
+
+Thank you!
